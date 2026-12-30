@@ -4,15 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pSprout"
-version = "0.1.0"
+version = "0.1.1"
 description = "Chemical generation utilities"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.15" # rdkit currently caps at 3.14
 dependencies = [
     "networkx",
     "PyYAML",
-    "rdkit",
+    "rdkit==2026.3.5",
 ]
+
+[dependency-groups]
+dev = ["ipykernel", "jupyter"]
 
 [project.optional-dependencies]
 visualization = [

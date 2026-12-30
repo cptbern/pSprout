@@ -51,13 +51,19 @@ When expansions from distinct support molecules reach a common product, their br
 
 ## Installation
 
-pSprout requires Python 3.10 or later. Check out the repository, and install the development dependencies:
+pSprout requires **Python 3.10–3.14** (rdkit currently caps at 3.14). The project is managed with [uv](https://docs.astral.sh/uv/); `uv.lock` and `.python-version` pin an exact, reproducible environment. Some visualization relies on GraphViz (install using your preferred package manager, e.g. 'brew install graphviz' on macos).
+
+```bash
+uv sync --extra visualization   # creates .venv and installs pSprout (editable)
+```
+
+If you prefer plain `pip`: `requirements.txt` is a pinned mirror of the lockfile (regenerated manually): 
 
 ```bash
 pip install -r requirements.txt
 ```
 
-The repository also includes `Overview.ipynb`, which demonstrates defining modifications, generating spaces, and visualizing results.
+The repository also includes Jupyter notebooks that demonstrate defining modifications, generating spaces, and visualizing results.
 
 ## Quick Start
 

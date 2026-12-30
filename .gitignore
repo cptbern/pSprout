@@ -7,6 +7,8 @@
 !/pyproject.toml
 !/README.md
 !/requirements.txt
+!/.python-version
+!/uv.lock
 
 # Keep the examples under version control (they are rendered natively on github.com; no external assets like lib/ or exports/ are needed for that rendering).
 !/Examples/
@@ -27,8 +29,10 @@
 
 # Always ignore environment and Python cache.
 .venv/
-**/.venv/
 __pycache__/
-**/__pycache__/
 *.py[cod]
-*DS_Store
+.DS_Store
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
